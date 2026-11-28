@@ -250,6 +250,7 @@ AI-Smart-Surveillance-System/
 ├── app.py
 ├── config.py
 ├── requirements.txt
+├── packages.txt
 ├── README.md
 ├── modules/
 │   ├── image_processing.py
@@ -344,7 +345,7 @@ pip install -r requirements.txt
 
 ### Step 6: Install Tesseract OCR (for OCR features)
 
-Install the Tesseract OCR application separately; the Python package alone does not install the OCR engine.
+Install the Tesseract OCR application separately; `pytesseract` is a Python wrapper and does not install the OCR engine. On Streamlit Community Cloud, the root-level `packages.txt` installs the Linux Tesseract engine and English language data.
 
 On Windows, a common installation path is:
 

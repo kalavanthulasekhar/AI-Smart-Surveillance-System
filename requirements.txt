@@ -37,7 +37,6 @@ lap>=0.5.12
 filterpy>=1.4.5
 
 # 7. OCR and Text Processing
-tesseract>=0.4.2
 pytesseract>=0.3.10
 easyocr>=1.7.1
 
