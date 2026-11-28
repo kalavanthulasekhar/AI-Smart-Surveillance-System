@@ -1,0 +1,104 @@
+
+# ==========================================
+# PYTHON ENVIRONMENT
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# IDE AND EDITORS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# DATASETS AND INPUT FILES
+# ==========================================
+data/images/*
+data/videos/*
+!data/images/.gitkeep
+!data/videos/.gitkeep
+
+# ==========================================
+# GENERATED OUTPUTS
+# ==========================================
+outputs/processed_images/*
+outputs/processed_videos/*
+outputs/reports/*
+!outputs/processed_images/.gitkeep
+!outputs/processed_videos/.gitkeep
+!outputs/reports/.gitkeep
+
+# ==========================================
+# YOLO AND MODEL WEIGHTS
+# ==========================================
+*.pt
+*.pth
+*.onnx
+*.weights
+*.engine
+*.tflite
+*.keras
+*.h5
+*.pb
+
+# Keep Haar Cascade XML in GitHub.
+# Do not ignore *.xml
+
+# ==========================================
+# OCR AND TEMPORARY FILES
+# ==========================================
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+
+# ==========================================
+# PYTHON TESTING AND COVERAGE
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# STREAMLIT
+# ==========================================
+.streamlit/secrets.toml
+
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# GENERATED REPORTS AND EXPORTS
+# ==========================================
+*.csv
+*.xlsx
+*.zip
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini

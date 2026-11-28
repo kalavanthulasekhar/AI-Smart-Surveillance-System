@@ -1,0 +1,84 @@
+
+# ==========================================
+# AI-POWERED SMART SURVEILLANCE SYSTEM
+# Python 3.11
+# ==========================================
+
+# 1. Core Libraries
+numpy>=1.26.4,<2.0
+pandas>=2.2.0
+scipy>=1.13.0
+Pillow>=10.3.0
+
+# 2. Computer Vision and Image Processing
+opencv-python>=4.10.0
+scikit-image>=0.24.0
+imutils>=0.5.4
+albumentations>=1.4.0
+
+
+# 3. Image Processing and Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.2
+plotly>=5.22.0
+
+# 4. Feature Extraction and Machine Learning
+scikit-learn>=1.5.0
+joblib>=1.4.2
+
+# 5. Deep Learning and Object Detection
+ultralytics>=8.3.0
+torch>=2.3.0
+torchvision>=0.18.0
+timm>=1.0.0
+
+# 6. Object Tracking
+lap>=0.5.12
+filterpy>=1.4.5
+
+# 7. OCR and Text Processing
+tesseract>=0.4.2
+pytesseract>=0.3.10
+easyocr>=1.7.1
+
+# 8. Streamlit Dashboard
+streamlit>=1.37.0
+pyarrow>=17,<22
+streamlit-option-menu>=0.3.13
+streamlit-webrtc>=0.47.0
+streamlit-extras>=0.4.3
+streamlit-image-comparison>=0.0.4
+
+# 9. Video Processing
+imageio>=2.34.0
+imageio-ffmpeg>=0.5.1
+av>=12.0.0
+
+# 10. API and Backend
+Flask>=3.0.0
+Flask-Cors>=4.0.0
+fastapi>=0.111.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+
+# 11. Data Validation and Configuration
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+PyYAML>=6.0.1
+requests>=2.32.0
+
+# 12. Reporting and Utilities
+tqdm>=4.66.0
+openpyxl>=3.1.5
+reportlab>=4.2.0
+
+# 13. Testing and Code Quality
+pytest>=8.2.0
+pytest-cov>=5.0.0
+black>=24.4.0
+flake8>=7.1.0
+
+# 14. Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.29.0
+notebook>=7.2.0
