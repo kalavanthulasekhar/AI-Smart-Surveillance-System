@@ -345,7 +345,7 @@ pip install -r requirements.txt
 
 ### Step 6: Install Tesseract OCR (for OCR features)
 
-Install the Tesseract OCR application separately; `pytesseract` is a Python wrapper and does not install the OCR engine. On Streamlit Community Cloud, the root-level `packages.txt` installs the Linux Tesseract engine and English language data.
+Install the Tesseract OCR application separately; `pytesseract` is a Python wrapper and does not install the OCR engine. On Streamlit Community Cloud, the root-level `packages.txt` installs the Linux Tesseract engine, English language data, and OpenCV's required Linux libraries.
 
 On Windows, a common installation path is:
 
