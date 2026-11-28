@@ -7,8 +7,9 @@
 
 An interactive computer-vision dashboard for analyzing images and videos. It brings together YOLOv8 object detection, ByteTrack tracking, face detection, image processing, motion analysis, HOG features, and OCR in one Streamlit application.
 
-> **Project:** [github.com/kalavanthulasekhar/AI-Smart-Surveillance-System](https://github.com/kalavanthulasekhar/AI-Smart-Surveillance-System)  
-> **Status:** Local application; no hosted demo is currently available.
+> **Live Demo:** [Open the application on Render](https://ai-smart-surveillance-system-qkaa.onrender.com)
+>
+> **Source:** [GitHub repository](https://github.com/kalavanthulasekhar/AI-Smart-Surveillance-System)
 
 ---
 
